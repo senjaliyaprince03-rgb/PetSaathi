@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import List, Optional, Dict, Any
 
+import utils.transport
+import utils.session
 app = FastAPI(title="PetSaathi Fast API Microservice")
 
 app.add_middleware(
